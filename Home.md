@@ -17,7 +17,7 @@ T easy is a project developed in ICT module at Chung Ang University. It's been d
 
 ### Coding conventions
 
-Follow this [link](/Coding conventions)
+Follow this [link](Coding conventions)
 
 ### How to create a wiki page
 
