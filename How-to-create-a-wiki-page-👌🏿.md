@@ -45,7 +45,7 @@ The *Gamma function* satisfying $\Gamma(n) = (n-1)!\quad\forall n\in\mathbb N$ i
 > You can find more information about **LaTeX** mathematical expressions [here](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference).
 
 ## See also <a name="See also"></a>
-[Home](/Home)
+[Home](https://github.com/bereng-a/CAu_ICT_2019/wiki)
 
 ## External links <a name="External links"></a>
 * Pause Process is a chronic about technic and aesthetic in video games - [channel](https://www.youtube.com/channel/UC0JUkXAVVA4qWH1BQRs5N3A/featured)
