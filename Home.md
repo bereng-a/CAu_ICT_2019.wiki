@@ -21,4 +21,4 @@ Follow this [link](https://github.com/bereng-a/CAu_ICT_2019/wiki/Coding-conventi
 
 ### How to create a wiki page
 
-Follow this [link](/How to setup 👌🏿)
+Follow this [link](https://github.com/bereng-a/CAu_ICT_2019/wiki/How-to-create-a-wiki-page-%F0%9F%91%8C%F0%9F%8F%BF)
