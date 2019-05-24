@@ -6,29 +6,29 @@ Welcome on the wiki, I will tell you how to create a page from scratch.[^1]
 | **Contents** |
 | -------- |
 | [1. Summary](#summary) |
-| [2. First Title](#First Title) |
-| [3. Second Title](#Second Title) |
-| [3.1. First subtitle](#First subtitle) |
+| [2. First Title](#First) |
+| [3. Second Title](#Second) |
+| [3.1. First subtitle](#Firstsub) |
 | [4. Katext](#katext) |
-| [5. See also](#See also) |
-| [6. External links](#External links) |
+| [5. See also](#Seealso) |
+| [6. External links](#Externallinks) |
 
 
 ## Summary <a name="summary"></a>
 In this part, you have to summarize the page. 
 
-## First Title <a name="First Title"></a>
+## First Title <a name="First"></a>
 Verum ad istam omnem orationem brevis est defensio. Nam quoad aetas M. Caeli dare potuit isti suspicioni locum, fuit primum ipsius pudore, deinde etiam patris diligentia disciplinaque munita. Qui ut huic virilem togam deditšnihil dicam hoc loco de me; tantum sit, quantum vos existimatis; hoc dicam, hunc a patre continuo ad me esse deductum; nemo hunc M. Caelium in illo aetatis flore vidit nisi aut cum patre aut mecum aut in M. Crassi castissima domo, cum artibus honestissimis erudiretur.
 
 Utque aegrum corpus quassari etiam levibus solet offensis, ita animus eius angustus et tener, quicquid increpuisset, ad salutis suae dispendium existimans factum aut cogitatum, insontium caedibus fecit victoriam luctuosam.
 
 Incenderat autem audaces usque ad insaniam homines ad haec, quae nefariis egere conatibus, Luscus quidam curator urbis subito visus: eosque ut heiulans baiolorum praecentor ad expediendum quod orsi sunt incitans vocibus crebris. qui haut longe postea ideo vivus exustus est.
 
-## Second Title <a name="Second Title"></a>
+## Second Title <a name="Second"></a>
 
 Quibus ita sceleste patratis Paulus cruore perfusus reversusque ad principis castra multos coopertos paene catenis adduxit in squalorem deiectos atque maestitiam, quorum adventu intendebantur eculei uncosque parabat carnifex et tormenta. et ex is proscripti sunt plures actique in exilium alii, non nullos gladii consumpsere poenales. nec enim quisquam facile meminit sub Constantio, ubi susurro tenus haec movebantur, quemquam absolutum.
 
-### First subtitle <a name="First subtitle"></a>
+### First subtitle <a name="Firstsub"></a>
 
 Hac ex causa conlaticia stipe Valerius humatur ille Publicola et subsidiis amicorum mariti inops cum liberis uxor alitur Reguli et dotatur ex aerario filia Scipionis, cum nobilitas florem adultae virginis diuturnum absentia pauperis erubesceret patris.
 
@@ -44,7 +44,7 @@ The *Gamma function* satisfying $\Gamma(n) = (n-1)!\quad\forall n\in\mathbb N$ i
 
 > You can find more information about **LaTeX** mathematical expressions [here](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference).
 
-## See also <a name="See also"></a>
+## See also <a name="Seealso"></a>
 [Home](https://github.com/bereng-a/CAu_ICT_2019/wiki)
 
 ## External links <a name="External links"></a>
