@@ -2,7 +2,7 @@
 
 Welcome to the CAu_ICT_2019 wiki!
 
-
+![alt text](https://wanderwayer.com/wp-content/uploads/2016/06/friends-travel-golden-bay.jpg)
 > Coming together is a beginning; keeping together is progress; working together is success.
 
 # Contents
